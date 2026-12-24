@@ -1,20 +1,14 @@
 {
-  "name": "nodejs",
+  "name": "web-gazette",
   "version": "1.0.0",
+  "private": true,
   "main": "index.js",
   "scripts": {
-    "run": "npm start",
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
+    "start": "node index.js",
+    "test": "node --check index.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "dependencies": {
-    "@types/node": "^18.0.6",
     "axios": "^1.3.2",
-    "express": "^4.18.2",
-    "node-fetch": "^3.2.6"
-  },
-  "description": ""
+    "express": "^4.18.2"
+  }
 }
